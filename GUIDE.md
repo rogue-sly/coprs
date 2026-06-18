@@ -22,15 +22,15 @@ Downloads all `Source0..N` tarballs to the current directory.
 ### 2. Build an SRPM
 
 ```bash
-rpmbuild -bs --define "_topdir $(pwd)" projects/project.spec
+rpmbuild -bs project.spec
 ```
 
-Produces `./SRPMS/project-<version>-<release>.fc43.src.rpm` inside the repo.
+Produces `~/rpmbuild/SRPMS/project-<version>-<release>.fc44.src.rpm`.
 
 ### 3. Rebuild in a clean mock chroot
 
 ```bash
-sudo mock -r fedora-43-x86_64 --rebuild ./SRPMS/project-*.src.rpm
+sudo mock -r fedora-43-x86_64 --rebuild ~/rpmbuild/SRPMS/project-*.src.rpm
 ```
 
 This simulates the exact COPR build environment. Resulting RPMs land at `/var/lib/mock/fedora-43-x86_64/result/`.
@@ -64,10 +64,7 @@ sudo dnf install /var/lib/mock/fedora-43-x86_64/result/*.rpm
 
 ```bash
 cd projects
-
 spectool -g -R project.spec
-
-rpmbuild -bs --define "_topdir $(pwd)" project.spec
-
-sudo mock -r fedora-43-x86_64 --rebuild ../SRPMS/project-*.src.rpm
+rpmbuild -bs project.spec
+sudo mock -r fedora-43-x86_64 --rebuild ~/rpmbuild/SRPMS/project-*.src.rpm
 ```
