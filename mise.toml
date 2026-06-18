@@ -1,0 +1,2 @@
+[tools]
+"pipx:rpm-spec-language-server" = "latest"
