@@ -5,5 +5,11 @@ This repo contain rpm spec files for various copr repos I maintain on [copr.fedo
 ## Projects
 
 - **Pixelorama**:
+
   - [Github](https://github.com/Orama-Interactive/Pixelorama)
   - [Copr](https://copr.fedorainfracloud.org/coprs/roguedotsly/pixelorama/)
+
+- **TrenchBroom**:
+
+  - [Github](https://github.com/TrenchBroom/TrenchBroom)
+  - [Copr](https://copr.fedorainfracloud.org/coprs/roguedotsly/trenchbroom/)
