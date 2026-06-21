@@ -1,0 +1,19 @@
+wrap = "keep"  # options: {"keep", "no", INTEGER}
+number = true  # options: {false, true}
+end_of_line = "lf"  # options: {"lf", "crlf", "keep"}
+validate = true  # options: {false, true}
+
+# options: a list of enabled extensions (default: all installed are enabled)
+# extensions = [
+#     "gfm",
+#     "toc",
+# ]
+
+# options: a list of enabled code formatter languages (default: all installed are enabled)
+# codeformatters = [
+#     "python",
+#     "json",
+# ]
+
+# Python 3.13+ only:
+exclude = []  # options: a list of file path pattern strings
