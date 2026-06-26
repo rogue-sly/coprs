@@ -13,3 +13,8 @@ This repo contain rpm spec files for various copr repos I maintain on [copr.fedo
 
   - [Github](https://github.com/TrenchBroom/TrenchBroom)
   - [Copr](https://copr.fedorainfracloud.org/coprs/roguedotsly/trenchbroom/)
+
+- **mprisence**:
+
+  - [Github](https://github.com/lazykern/mprisence)
+  - [Copr](https://copr.fedorainfracloud.org/coprs/roguedotsly/mprisence/)
