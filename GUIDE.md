@@ -8,6 +8,10 @@ sudo dnf install -y mock spectool rpm-build
 
 ## Workflow
 
+> [!NOTE]
+> You can alternatively use mise tasks instead
+> which are a lot more easier to work around with
+
 All commands assume the repo root as working directory.
 
 ### 1. Download sources
