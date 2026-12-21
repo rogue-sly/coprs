@@ -1,5 +1,6 @@
 [env]
-MOCK_CHROOT = "fedora-43-x86_64"
+MOCK_CHROOT = "fedora-45-x86_64"
 
 [tools]
 "pipx:rpm-spec-language-server" = "latest"
+uv = "latest"
