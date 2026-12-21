@@ -12,7 +12,7 @@
 %global _tarball_aarch64 Pixelorama-Linux-ARM64
 
 Name:           pixelorama
-Version:        1.1.10
+Version:        1.2.4
 Release:        1%{?dist}
 Summary:        A free and open source pixel art sprite editor
 
