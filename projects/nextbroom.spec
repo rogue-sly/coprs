@@ -4,7 +4,7 @@
 
 Name:           nextbroom
 Version:        ?
-Release:        ?
+Release:        1%{?dist}
 Summary:        Cross-Platform Level Editor
 
 License:        GPL-3.0-only
