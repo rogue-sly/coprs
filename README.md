@@ -1,6 +1,7 @@
 # Coprs
 
-This repo contain rpm spec files for various copr repos I maintain on [copr.fedorainfracloud.org](https://copr.fedorainfracloud.org/coprs/roguedotsly/).
+This repo contain rpm spec files for various copr repos I maintain on
+[copr.fedorainfracloud.org](https://copr.fedorainfracloud.org/coprs/roguedotsly/).
 
 ## Projects
 

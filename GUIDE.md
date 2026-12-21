@@ -37,7 +37,8 @@ Produces `~/rpmbuild/SRPMS/project-<version>-<release>.fc44.src.rpm`.
 sudo mock -r fedora-43-x86_64 --rebuild ~/rpmbuild/SRPMS/project-*.src.rpm
 ```
 
-This simulates the exact COPR build environment. Resulting RPMs land at `/var/lib/mock/fedora-43-x86_64/result/`.
+This simulates the exact COPR build environment. Resulting RPMs land at
+`/var/lib/mock/fedora-43-x86_64/result/`.
 
 ## Useful mock commands
 
@@ -56,7 +57,8 @@ This simulates the exact COPR build environment. Resulting RPMs land at `/var/li
 ls /etc/mock/ | grep fedora
 ```
 
-Common ones: `fedora-43-x86_64.cfg`, `fedora-43-aarch64.cfg`, `fedora-rawhide-x86_64.cfg`.
+Common ones: `fedora-43-x86_64.cfg`, `fedora-43-aarch64.cfg`,
+`fedora-rawhide-x86_64.cfg`.
 
 ## Installing the result to test
 
