@@ -1,7 +1,7 @@
 %global app_name mprisence
 
 Name:           mprisence
-Version:        1.7.0
+Version:        1.10.0
 Release:        1%{?dist}
 Summary:        Discord Rich Presence for MPRIS media players
 
