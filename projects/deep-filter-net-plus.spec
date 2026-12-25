@@ -9,7 +9,7 @@ License:        Apache-2.0
 URL:            https://github.com/ismailivanov/DeepFilterNetPlus
 Source0:        https://github.com/ismailivanov/DeepFilterNetPlus/archive/v%{version}/DeepFilterNetPlus-%{version}.tar.gz
 
-ExclusiveArch:  x86_64 aarch64
+ExclusiveArch:  x86_64
 
 BuildRequires:  cargo
 BuildRequires:  gcc
