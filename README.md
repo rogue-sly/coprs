@@ -19,3 +19,4 @@ This repo contain rpm spec files for various copr repos I maintain on
 
 - **DeepFilterNetPlus**:
   - [Github](https://github.com/ismailivanov/DeepFilterNetPlus)
+  - [Copr](https://copr.fedorainfracloud.org/coprs/roguedotsly/DeepFilterNetPlus/)
