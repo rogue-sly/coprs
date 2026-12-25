@@ -49,25 +49,13 @@ Daikatana, and more.
 
 %prep
 %setup -q -n NextBroom-%{version}
-sed -i '/vcpkg/d' CMakeLists.txt
-sed -i '/^find_package(freeimage CONFIG REQUIRED)/i set(freeimage_DIR "${CMAKE_CURRENT_SOURCE_DIR}/cmake/packages" CACHE PATH "" FORCE)' CMakeLists.txt
-sed -i '/^find_package(freetype CONFIG REQUIRED)/i set(freetype_DIR "${CMAKE_CURRENT_SOURCE_DIR}/cmake/packages" CACHE PATH "" FORCE)' CMakeLists.txt
-sed -i '/add_subdirectory(test)/d' lib/kdl/CMakeLists.txt lib/vm/CMakeLists.txt lib/upd/CMakeLists.txt
-sed -i '/add_subdirectory(test)/d; /add_subdirectory(benchmark)/d' common/CMakeLists.txt
-git init
-git config user.email "builder@copr"
-git config user.name "COPR Builder"
-git add -A
-git commit -m "nextbroom-%{version}"
-git tag v%{version}
-rm -rf vcpkg
 
 %build
 %cmake -GNinja \
   -DCMAKE_BUILD_TYPE=Release \
   -DTB_ENABLE_CCACHE=ON \
   -DTB_ENABLE_PCH=OFF
-export QT_QPA_PLATFORM=offscreen
+# export QT_QPA_PLATFORM=offscreen
 %cmake_build
 
 %install
